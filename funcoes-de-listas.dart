@@ -11,5 +11,8 @@ void main() {
   print(idades.contains(33));
   print(idades.indexOf(85));
   print(idades.remove(15));
+  print(idades.removeAt(4));
+  idades.shuffle();
+
   print(idades);
 }
